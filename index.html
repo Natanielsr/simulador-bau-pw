@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador Baú Rubi - Perfect World</title>
+  <link rel="stylesheet" href="simulator.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tahoma:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="mmo-main-container">
+  <div class="mmo-wrapper">
+    <div class="mmo-window">
+      <!-- Ornate Border Elements -->
+      <div class="mmo-border-tl"></div>
+      <div class="mmo-border-tr"></div>
+      <div class="mmo-border-bl"></div>
+      <div class="mmo-border-br"></div>
+
+      <!-- Title Bar -->
+      <div class="mmo-title-bar">
+        <div class="mmo-title">Inventario</div>
+        <div class="mmo-close-btn">X</div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="mmo-content">
+        <!-- Chest Area (Top) -->
+        <div class="mmo-chest-area">
+          <div class="chest-display">
+            <img src="./referencia_files/35300.png" alt="Baú Rubi" class="chest-img" id="chest-img">
+          </div>
+          <div class="chest-actions">
+            <button class="mmo-btn" id="btn-open-1">Abrir 1</button>
+            <button class="mmo-btn" id="btn-open-10">Abrir 10</button>
+            <button class="mmo-btn" id="btn-open-100">Abrir 100</button>
+          </div>
+        </div>
+
+        <!-- Inventory Area -->
+        <div class="mmo-inventory-header">
+          <div class="mmo-coins">
+            <span class="mmo-coin-icon"></span>
+            <span class="mmo-coin-text" id="total-opened">0</span>
+          </div>
+        </div>
+
+        <div class="mmo-inventory-grid" id="inventory-grid">
+          <!-- Inventory items injected here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Log Panel (Below) -->
+    <div class="mmo-window mmo-log-window">
+      <div class="mmo-title-bar">
+        <div class="mmo-title">Últimos Drops</div>
+      </div>
+      <div class="mmo-log-list" id="log-list">
+        <!-- Logs injected here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Drop Rates Panel -->
+  <div class="mmo-wrapper">
+    <div class="mmo-window mmo-rates-window">
+      <div class="mmo-title-bar">
+        <div class="mmo-title">Taxas de Drop</div>
+      </div>
+      <div class="mmo-rates-list" id="rates-list">
+        <!-- Rates injected here -->
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <script src="simulator.js"></script>
+</body>
+
+</html>
